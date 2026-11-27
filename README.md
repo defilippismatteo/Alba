@@ -13,7 +13,7 @@ Per confrontare la versione installata, apri **Impostazioni → Generali → Spa
 
 ## Come installarla
 
-![Guida animata. Scarica il pacchetto, collega l’iPhone, importa Alba.ipa in iLoader e apri Alba.](media/installa.gif)
+![Guida animata con schermate di GitHub e iLoader. Scarica Alba.ipa, collega l’iPhone, accedi e premi Import IPA.](media/installazione-alba.gif)
 
 Il pulsante scarica un file **IPA**. Per installarlo sul telefono occorre firmarlo con il tuo Apple Account.
 
