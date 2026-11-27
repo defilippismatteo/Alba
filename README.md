@@ -26,7 +26,9 @@ Con una firma personale gratuita, il profilo scade dopo sette giorni. Rinnova la
 
 ## Come usarla
 
-![Guida animata. Modifica l’orario, scegli suoneria e missione, attiva la sveglia e completa la missione al risveglio.](media/usa.gif)
+![Guida animata su iPhone. Imposta l’orario, scegli una missione e aprila dal blocco schermo.](media/utilizzo-alba.gif)
+
+La guida mostra Alba e la schermata di blocco su un iPhone 17 Pro simulato con iOS 26.5. La missione di esempio è **Memoria**.
 
 1. In **Sveglia**, tocca **Modifica orario**, scegli l’ora e premi **Salva**.
 2. Apri **Suoneria** per scegliere un tono. In **Missione** scegli **Codice QR**, **Caccia agli oggetti**, **Calcolo** o **Memoria**. Se scegli il QR, esponilo su carta o su un altro schermo.
