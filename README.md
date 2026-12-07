@@ -2,14 +2,23 @@
 
 Alba è una sveglia per iPhone. Per completare il risveglio puoi scansionare un QR, fotografare un oggetto, risolvere tre addizioni o ricordare una sequenza.
 
-## Versione
+## Versione più recente
 
-**Alba 2.3 · build 13 · 27 novembre 2026**  
-Richiede un iPhone con **iOS 26.1 o successivo**.
+**Alba 2.4.3** · Versione di prova per **iOS 26.1 o successivo**.
 
-[**Scarica qui**](https://github.com/defilippismatteo/Alba/releases/latest/download/Alba.ipa)
+[**Scarica qui**](https://github.com/defilippismatteo/Alba/releases/download/v2.4.3/Alba.ipa) · [Novità di Alba 2.4.3](https://github.com/defilippismatteo/Alba/releases/tag/v2.4.3)
 
-Per confrontare la versione installata, apri **Impostazioni → Generali → Spazio iPhone → Alba** e confronta il numero di versione con quello nella [release più recente](https://github.com/defilippismatteo/Alba/releases/latest). Per aggiornare, scarica di nuovo il pacchetto e importalo con lo stesso Apple Account usato per installarlo.
+Per vedere la versione installata, apri **Impostazioni → Generali → Spazio iPhone → Alba**. Per aggiornare, scarica il pacchetto e importalo con lo stesso Apple Account usato per installare Alba.
+
+## Versioni precedenti
+
+| Versione | Note | Download |
+| --- | --- | --- |
+| Alba 2.4.3 (edizione precedente) | [Archivio](https://github.com/defilippismatteo/Alba/releases/tag/v2.4.3-archivio) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.4.3-archivio/Alba.ipa) |
+| Alba 2.3 | [Ultima stabile](https://github.com/defilippismatteo/Alba/releases/tag/v2.3) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.3/Alba.ipa) |
+| Alba 1.0 | [Archivio](https://github.com/defilippismatteo/Alba/releases/tag/v1.0) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v1.0/Alba.ipa) |
+
+[Tutte le release di Alba](https://github.com/defilippismatteo/Alba/releases)
 
 ## Come installarla
 
