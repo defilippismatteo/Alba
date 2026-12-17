@@ -29,7 +29,7 @@ Per vedere la versione installata, apri **Impostazioni → Generali → Spazio i
 
 ## Come installarla
 
-![Guida animata con schermate di GitHub e iLoader. Scarica Alba.ipa, collega l’iPhone, accedi e premi Import IPA.](media/installazione-alba.gif)
+[**Scarica il video: installazione di Alba**](https://github.com/defilippismatteo/Alba/releases/download/v2.5/Alba-2.5-guida-installazione-4K60.mp4) · 4K, 60 fps
 
 Il pulsante scarica un file **IPA**. Per installarlo sul telefono occorre firmarlo con il tuo Apple Account.
 
@@ -42,11 +42,11 @@ Con una firma personale gratuita, il profilo scade dopo sette giorni. Rinnova la
 
 ## Come usarla
 
-![Guida animata su iPhone. Imposta l’orario, scegli una missione e aprila dal blocco schermo.](media/utilizzo-alba.gif)
+[**Scarica il video: utilizzo di Alba**](https://github.com/defilippismatteo/Alba/releases/download/v2.5/Alba-2.5-guida-utilizzo-4K60.mp4) · 4K, 60 fps
 
-La guida mostra Alba e la schermata di blocco su un iPhone 17 Pro simulato con iOS 26.5. La missione di esempio è **Memoria**.
+La guida illustrata mostra come regolare la sveglia sulla ghiera, completare la missione Memoria e usare la verifica del risveglio.
 
-1. In **Sveglia**, tocca **Modifica orario**, scegli l’ora e premi **Salva**.
-2. Apri **Suoneria** per scegliere un tono. In **Missione** scegli **Codice QR**, **Caccia agli oggetti**, **Calcolo**, **Memoria** o **Passi**. Se scegli il QR, esponilo su carta o su un altro schermo.
-3. Tocca **Attiva sveglia** e consenti gli avvisi quando iOS lo chiede. Puoi usare **Prova tra 20 secondi** per un test rapido.
-4. Quando suona, tocca **Apri missione** e completa la prova. iOS gestisce il comando **Stop** e i tasti del telefono.
+1. Tocca **Imposta una sveglia**. Scorri sulla ghiera per cambiare l’orario oppure tocca **Imposta ora esatta**.
+2. In **Missioni**, tocca **Aggiungi missione** e scegli la prova. Se vuoi usare solo Memoria, rimuovi la missione QR preimpostata. Tocca **Salva**.
+3. Quando suona, tocca **Inizia missione** e completa la prova.
+4. Se hai attivato **Verifica risveglio** per quella sveglia, dopo 5–10 minuti Alba ti chiede «Sei ancora sveglio?». Tocca **Sono sveglio** entro 60 secondi; altrimenti la sveglia suona di nuovo.
