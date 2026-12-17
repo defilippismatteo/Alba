@@ -4,7 +4,7 @@ Alba è una sveglia per iPhone. Per completare il risveglio puoi scansionare un 
 
 ## Versione più recente
 
-**Alba 2.5 (build 20)** · Versione di prova per **iOS 26.1 o successivo**.
+**Alba 2.5 (build 20)** · Per **iOS 26.1 o successivo**.
 
 [**Scarica qui**](https://github.com/defilippismatteo/Alba/releases/download/v2.5/Alba.ipa) · [Novità di Alba 2.5](https://github.com/defilippismatteo/Alba/releases/tag/v2.5)
 
@@ -22,7 +22,7 @@ Per vedere la versione installata, apri **Impostazioni → Generali → Spazio i
 | --- | --- | --- |
 | Alba 2.4.3 | [Note](https://github.com/defilippismatteo/Alba/releases/tag/v2.4.3) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.4.3/Alba.ipa) |
 | Alba 2.4.3 (edizione precedente) | [Archivio](https://github.com/defilippismatteo/Alba/releases/tag/v2.4.3-archivio) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.4.3-archivio/Alba.ipa) |
-| Alba 2.3 | [Ultima stabile](https://github.com/defilippismatteo/Alba/releases/tag/v2.3) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.3/Alba.ipa) |
+| Alba 2.3 | [Note](https://github.com/defilippismatteo/Alba/releases/tag/v2.3) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v2.3/Alba.ipa) |
 | Alba 1.0 | [Archivio](https://github.com/defilippismatteo/Alba/releases/tag/v1.0) | [Scarica IPA](https://github.com/defilippismatteo/Alba/releases/download/v1.0/Alba.ipa) |
 
 [Tutte le release di Alba](https://github.com/defilippismatteo/Alba/releases)
